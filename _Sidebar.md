@@ -1,6 +1,6 @@
 IxNetwork  
 > ReST API  
->* Sample Scripts  
+>* [Sample Scripts](https://github.com/OpenIxia/IxNetwork/wiki/IxNetwork-Sample-Scripts)  
 >* API Modules  
 >* Utilities
 
