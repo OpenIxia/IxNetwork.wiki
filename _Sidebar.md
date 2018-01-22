@@ -1,13 +1,13 @@
 IxNetwork  
 > ReST API  
->> Sample Scripts  
->> API Modules  
->> Utilities
+>* Sample Scripts  
+>* API Modules  
+>* Utilities
 
 IxLoad
 > ReST API  
->> Sample Scripts  
->> API Modules  
+>* Sample Scripts  
+>* API Modules  
 
  
 
