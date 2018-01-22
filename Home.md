@@ -3,8 +3,4 @@ Hello and welcome to the central location where you can get all of IxNetwork and
 
 For everything else on Ixia automation, please visit: [http://www.ixiaautomation.com](http://www.ixiaautomation.com)
 
-Updates:
-
->[01/02/2018: 8.40 ReST API changes](/hubogee/Ixia/wiki/IxNetwork-Change-Logs/#1/2/2018:-8.40-ReST-API-changes)<br>
->[12/16/2017: configTrafficItem parameter enhancements](/hubogee/Ixia/wiki/IxNetwork-Change-Logs/#12/16/2017:-configTrafficItem-parameter-changed)
 
