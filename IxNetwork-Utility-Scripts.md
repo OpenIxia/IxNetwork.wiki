@@ -1,5 +1,6 @@
 <a id="top"></a>
 >- [MonitoryTraffic.py](#MonitorTraffic)
+>- [convertIxncfgToJson.py](#convertIxncfgToJson)
 >- [verifyPortLicense.py](#verifyPortLicense)
 >- [ixVmChassisBuilderRestApi.py](#ixVmChassisBuilderRestApi)
 
@@ -62,6 +63,40 @@
        For monitoring protocol session flappings:
           Enter: python monitorTraffic.py -apiServerIp 192.168.70.127 -protocolSessions "bgp" -frameLossThreshold 2 -recordStatsToFile
 
+[Back to top](#top)
+
+<a id="convertIxncfgToJson"></a>
+**convertIxncfgToJson.py**
+
+    Description                                                                                                                                              
+                                                                                                                                                         
+    This script converts .ixncfg configurations to a JSON config file:                                                                                   
+                                                                                                                                                         
+    - All converted filenames are the same names as the original .ixncfg config file with the .json extension.                                           
+    - All converted JSON config files are stored in the user defined variable destinationPath.                                                           
+    - You provide a list of folders containing .ixncfg config files and this script will convert all .ixncfg                                             
+      config files in it.                                                                                                                                
+    - You could also provide a list of .ixncfg config files including its path.                                                                          
+                                                                                                                                                         
+    This script could connect to any IxNetwork API servers: Windows or Linux.                                                                            
+                                                                                                                                                         
+        1> It will load each .ixncfg file (Takes approximately a minute to load).                                                                        
+        2> Verify port state if the ports are being connected to the chassis and ports.                                                                  
+        3> If ports are not assigned, then the port verification will be skipped.                                                                        
+        4> Export the loaded configuration to a JSON config file.                                                                                        
+                                                                                                                                                         
+
+    Variables                                                                                                                                                
+                                                                                                                                                         
+        destinationPath: The location to store all the converted .json config files                                                                          
+                                                                                                                                                         
+        ixncfgFolder: Provide a list of all the folders with .ixncfg config files.                                                                           
+                      This script will automatically convert all .ixncfg in each folder.                                                                     
+                      Leave variable empty if none.                                                                                                          
+                                                                                                                                                         
+        ixncfgFiles:  Provide a list of all the .ixncfg files including its path.                                                                            
+                      Leave variable empty if none.                                                                                                          
+                                                                                                                                                         
 [Back to top](#top)
 
 <a id="verifyPortLicense"></a>
