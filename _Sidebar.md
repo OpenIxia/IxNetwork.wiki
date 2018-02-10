@@ -4,7 +4,7 @@
 >* [Utilities](https://github.com/OpenIxia/IxNetwork/wiki/IxNetwork-Utility-Scripts)  
 
 > Tutorial Video
->* [Configuring IxNetwork using the Linux API Server](https://youtu.be/qSkgQvhGUeY)
+>* [Configuring IxNetwork using the Linux API Server](http://www.ixiaautomation.com/LinuxApiServerTutorialVideo)
 
   
 
